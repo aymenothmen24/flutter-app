@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745927464778",
+    "project_id": "emotionapp-3b51e",
+    "storage_bucket": "emotionapp-3b51e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745927464778:android:89b37a140fe32d583253b3",
+        "android_client_info": {
+          "package_name": "com.example.projet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVLG5Ak0ntUR8AaYKMujDDF6z_3Y9kZZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
