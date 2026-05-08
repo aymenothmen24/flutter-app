@@ -1,25 +1,3 @@
-// ── lib/services/api_emotion_service.dart ────────────────────────────────────
-// Optional: calls your Python backend for advanced NLP emotion detection.
-// Set AppConstants.pythonApiUrl to your server URL to enable this.
-//
-// Example Python Flask endpoint (deploy to Railway / Render / VPS):
-//
-//   from flask import Flask, request, jsonify
-//   from transformers import pipeline
-//
-//   app = Flask(__name__)
-//   classifier = pipeline("text-classification",
-//       model="j-hartmann/emotion-english-distilroberta-base",
-//       return_all_scores=True)
-//
-//   @app.route('/analyse', methods=['POST'])
-//   def analyse():
-//       text = request.json.get('text', '')
-//       results = classifier(text)[0]
-//       return jsonify({'scores': results})
-//
-//   if __name__ == '__main__':
-//       app.run(host='0.0.0.0', port=5000)
 
 import 'dart:convert';
 import 'package:http/http.dart' as http;
